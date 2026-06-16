@@ -1,0 +1,15 @@
+<h1>Marbella's Trading System</h1>
+<div class="dashboard-layout">
+  <div class="sidebar">
+    <h1 class="ims">MTG&S</h1>
+    <ul class="nav-links">
+      <li *ngIf="isAuth"><a routerLink="/dashboard">Dashbaord</a></li>
+      <li *ngIf="isAuth"><a routerLink="/transaction">Product</a></li>
+      <li *ngIf="isAuth"><a routerLink="/category">Category</a></li>
+    </ul>
+  </div>
+
+  <main class="main-content">
+    <app-inventory></app-inventory>
+  </main>
+</div>
